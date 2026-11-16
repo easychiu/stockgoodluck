@@ -1,5 +1,5 @@
 {
-  "asof": "2026-11-09 01:01 UTC",
+  "asof": "2026-11-16 01:03 UTC",
   "macro": [
     {
       "name": "HY信用利差",
@@ -27,13 +27,13 @@
     },
     {
       "name": "市場廣度RSP/SPY",
-      "reading": "6月+6.8%",
+      "reading": "6月+7.1%",
       "pts": 0.0,
       "note": "負=廣度差,撐盤"
     },
     {
       "name": "Shiller CAPE估值",
-      "reading": "38.9 極貴",
+      "reading": "40.0 極貴",
       "pts": 2.0,
       "note": "歷史均~17; 高估值→長期報酬偏低"
     }
@@ -43,28 +43,28 @@
     {
       "ticker": "^TWII",
       "name": "台股加權",
-      "total": 4.5,
-      "band": "升高 → 留意, 小幅減碼+拉現金",
+      "total": 2.0,
+      "band": "低脆弱 → 留在車上(時間在場內是 edge)",
       "signals": [
         {
           "name": "^TWII 趨勢/乖離",
-          "reading": "價39702/200MA41016",
-          "pts": 2.5,
-          "note": "跌破200MA(主出場訊號)"
+          "reading": "價43675/200MA41331",
+          "pts": 0,
+          "note": "在200MA上方+6%"
         }
       ]
     },
     {
       "ticker": "2330.TW",
       "name": "台積電",
-      "total": 4.5,
-      "band": "升高 → 留意, 小幅減碼+拉現金",
+      "total": 2.0,
+      "band": "低脆弱 → 留在車上(時間在場內是 edge)",
       "signals": [
         {
           "name": "2330.TW 趨勢/乖離",
-          "reading": "價2135/200MA2196",
-          "pts": 2.5,
-          "note": "跌破200MA(主出場訊號)"
+          "reading": "價2350/200MA2212",
+          "pts": 0,
+          "note": "在200MA上方+6%"
         }
       ]
     },
@@ -76,9 +76,9 @@
       "signals": [
         {
           "name": "^GSPC 趨勢/乖離",
-          "reading": "價7377/200MA7325",
+          "reading": "價7562/200MA7340",
           "pts": 0,
-          "note": "在200MA上方+1%"
+          "note": "在200MA上方+3%"
         }
       ]
     },
@@ -90,7 +90,7 @@
       "signals": [
         {
           "name": "QQQ 趨勢/乖離",
-          "reading": "價656/200MA680",
+          "reading": "價680/200MA681",
           "pts": 2.5,
           "note": "跌破200MA(主出場訊號)"
         }
